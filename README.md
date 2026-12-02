@@ -193,4 +193,4 @@ publishes checksums and moves the major tag (`v1`).
 
 ## Author
 
-Dmitry Fedotov, performance engineer: [fedotov.openline.one](https://fedotov.openline.one/).
+Dmitry Fedotov, performance engineer: [fedotov.openline.one](https://fedotov.openline.one/en/).
