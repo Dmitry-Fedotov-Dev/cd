@@ -190,3 +190,7 @@ shellcheck deploy.sh install.sh init.sh starters/deploy.sh
 
 Releases: push a `vX.Y.Z` tag; the workflow builds `cdd`/`cdctl` for linux amd64/arm64,
 publishes checksums and moves the major tag (`v1`).
+
+## Author
+
+Dmitry Fedotov, performance engineer: [fedotov.openline.one](https://fedotov.openline.one/).
